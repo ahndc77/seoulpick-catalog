@@ -38,22 +38,6 @@ window.SP_LOCK = {
    "salt": "9ZXYAMi7uwctCEjy12sCWQ==",
    "iv": "vJDL5M4SmGfp8CYO",
    "wrappedKey": "OCyJYVi6ptM52j8vek4PMFiRGYWvYVHMjLxrLl1WrUyWcyab/yGmvbxOhWTALNNB"
-  },
-  {
-   "id": "ks",
-   "label": "K Store (Test)",
-   "role": "wholesaler",
-   "salt": "pBM8WVIRmZqDcStOmS91BA==",
-   "iv": "8veebCkhfCCi6mfz",
-   "wrappedKey": "FBohISdPyHyiytmyBR3n92/M41szZZOb9/uO8V4xeWI++eiKYFfURCWmnWQ6RgGn"
-  },
-  {
-   "id": "sb01",
-   "label": "Sample Buyer 01 (Test)",
-   "role": "wholesaler",
-   "salt": "cpFkl7pUIZCx3RL4bFqPTQ==",
-   "iv": "HE+hLzkeP4ttvdz3",
-   "wrappedKey": "/Nms1gj52vcg8letWZY9nMghZQJeshgiaLvwBT/d3OMHQhINPWebiiX0jCXQGA7P"
   }
  ]
 };
